@@ -122,7 +122,7 @@ export default function DoctorChecklistPage() {
     sectionIndex: number,
     criteriaIndex: number,
     selectedOption: string,
-    criteria: Criteria,
+    criteria: Criteria
   ) => {
     const points = calculatePoints(selectedOption, criteria);
     setResponses((prev) => ({
@@ -221,12 +221,16 @@ export default function DoctorChecklistPage() {
         setSubmitMessage("Assessment submitted successfully!");
       } else {
         setSubmitMessage(
-          `Failed to submit assessment: ${responseData.error || "Unknown error"}. Please try again.`,
+          `Failed to submit assessment: ${
+            responseData.error || "Unknown error"
+          }. Please try again.`
         );
       }
     } catch (error) {
       setSubmitMessage(
-        `Error submitting assessment: ${error instanceof Error ? error.message : "Unknown error"}. Please try again.`,
+        `Error submitting assessment: ${
+          error instanceof Error ? error.message : "Unknown error"
+        }. Please try again.`
       );
     } finally {
       setIsSubmitting(false);
@@ -247,7 +251,7 @@ export default function DoctorChecklistPage() {
     section: Section,
     sectionIndex: number,
     criteria: Criteria,
-    criteriaIndex: number,
+    criteriaIndex: number
   ) => {
     const currentResponse = responses[sectionIndex]?.[criteriaIndex];
 
@@ -277,7 +281,7 @@ export default function DoctorChecklistPage() {
                         sectionIndex,
                         criteriaIndex,
                         option,
-                        criteria,
+                        criteria
                       );
                     }}
                     className="sr-only"
@@ -313,7 +317,7 @@ export default function DoctorChecklistPage() {
                     sectionIndex,
                     criteriaIndex,
                     e.target.value,
-                    criteria,
+                    criteria
                   );
                 }
               }}
@@ -356,7 +360,7 @@ export default function DoctorChecklistPage() {
                 sectionIndex,
                 criteriaIndex,
                 e.target.value,
-                criteria,
+                criteria
               )
             }
             placeholder={criteria.placeholder}
@@ -373,7 +377,7 @@ export default function DoctorChecklistPage() {
                 sectionIndex,
                 criteriaIndex,
                 e.target.value,
-                criteria,
+                criteria
               )
             }
             placeholder={criteria.placeholder}
@@ -391,7 +395,7 @@ export default function DoctorChecklistPage() {
     const { totalScore } = calculateScores();
     const totalPossible = quizData.reduce(
       (sum, section) => sum + section.totalPoints,
-      0,
+      0
     );
 
     return (
@@ -475,8 +479,7 @@ export default function DoctorChecklistPage() {
               />
             </div>
             <h1 className="text-4xl font-bold text-white mb-4">
-              NSTM, Certification Course. <br />
-              Capstone Project Assessment
+              NSTM / CTMPN CAPSTONE ASSESSMENT
             </h1>
             <p className="text-emerald-100 text-lg max-w-2xl mx-auto">
               Comprehensive evaluation tool for assessing doctor performance
@@ -612,7 +615,7 @@ export default function DoctorChecklistPage() {
                             section,
                             sectionIndex,
                             criteria,
-                            criteriaIndex,
+                            criteriaIndex
                           )}
                         </div>
                       </div>

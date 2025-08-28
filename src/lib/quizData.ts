@@ -101,7 +101,7 @@ export const quizData: Section[] = [
       {
         description:
           "Have you had any health issues related to previous travels?",
-        points: 1,
+        points: 2,
         inputType: "binary",
         options: ["Yes", "No"],
       },
@@ -133,13 +133,6 @@ export const quizData: Section[] = [
       },
       {
         description: "Are you familiar with the local food and water sources?",
-        points: 1,
-        inputType: "binary",
-        options: ["Yes", "No"],
-      },
-      {
-        description:
-          "Do you have any plans for activities or travel after returning home?",
         points: 1,
         inputType: "binary",
         options: ["Yes", "No"],
