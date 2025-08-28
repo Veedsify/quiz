@@ -481,10 +481,6 @@ export default function DoctorChecklistPage() {
             <h1 className="text-4xl font-bold text-white mb-4">
               NSTM / CTMPN CAPSTONE ASSESSMENT
             </h1>
-            <p className="text-emerald-100 text-lg max-w-2xl mx-auto">
-              Comprehensive evaluation tool for assessing doctor performance
-              during travel health consultations
-            </p>
           </div>
 
           <div className="p-2 md:p-10">
