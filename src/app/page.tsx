@@ -31,7 +31,7 @@ export default function DoctorChecklistPage() {
 
     switch (criteria.inputType) {
       case "binary": {
-        // Award full points for positive binary labels; zero for negatives
+        // Award full points for positive binary labels and "Not Applicable"; zero for negatives
         const positive = [
           "yes",
           "provided",
@@ -40,6 +40,7 @@ export default function DoctorChecklistPage() {
           "arranged",
           "done",
           "true",
+          "not applicable",
         ];
         const sel = selectedOption.trim().toLowerCase();
         return positive.includes(sel) ? criteria.points : 0;
